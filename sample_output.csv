@@ -1,0 +1,5 @@
+campaign_name,certification_id,certification_name,reviewer,status,due_date,days_overdue,is_overdue,total_items,pending_items,completed_items
+Q4 Access Certification,abc123,Q4 Access Certification - Finance,Jane Doe,PENDING,2026-11-15,17,Yes,45,12,33
+Q4 Access Certification,def456,Q4 Access Certification - IT Admins,John Smith,PENDING,2026-11-20,12,Yes,60,20,40
+Q4 Access Certification,ghi789,Q4 Access Certification - Sales,Jane Doe,PENDING,2026-12-20,0,No,30,30,0
+Q4 Access Certification,jkl012,Q4 Access Certification - HR,John Smith,COMPLETED,2026-11-15,0,No,25,0,25
